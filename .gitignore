@@ -1,0 +1,38 @@
+bin/
+obj/
+*.tmp
+*.png.txt
+__pycache__/
+.DS_Store
+
+# --- 機密情報（絶対にコミットしない） ---
+# Claude Code のログイン情報（アクセストークン・リフレッシュトークン）
+.credentials.json
+*.credentials.json
+# 環境変数・秘密鍵
+.env
+.env.*
+*.pem
+*.key
+
+# --- 個人の利用データ ---
+# usage API の応答を保存したファイル（--sample 用）
+usage.json
+usage-*.json
+# リポジトリ直下に出力したスナップショット（docs/ の画像は対象外）
+/*.png
+# error.log など（ユーザー名入りのパスを含むことがある）
+*.log
+
+# --- Claude Code / エディタのローカル設定 ---
+.claude/
+.vscode/
+.idea/
+
+# --- Python の仮想環境 ---
+.venv/
+venv/
+
+# --- OS ---
+Thumbs.db
+Desktop.ini
